@@ -1,11 +1,11 @@
 # FineDeliver
 
-![GitHub repo size](https://img.shields.io/github/repo-size/dileepadev/fine-deliver?color=red&label=repository%20size)
-![GitHub code size in bytes](https://img.shields.io/github/languages/code-size/dileepadev/fine-deliver?color=red)
-![GitHub language count](https://img.shields.io/github/languages/count/dileepadev/fine-deliver)
-![GitHub top language](https://img.shields.io/github/languages/top/dileepadev/fine-deliver)
-![GitHub](https://img.shields.io/github/license/dileepadev/fine-deliver?color=yellow)
-![GitHub commit activity](https://img.shields.io/github/commit-activity/m/dileepadev/fine-deliver?color=brightgreen&label=commits)
+![GitHub repo size](https://img.shields.io/github/repo-size/dileepadev/finedeliver?color=red&label=repository%20size)
+![GitHub code size in bytes](https://img.shields.io/github/languages/code-size/dileepadev/finedeliver?color=red)
+![GitHub language count](https://img.shields.io/github/languages/count/dileepadev/finedeliver)
+![GitHub top language](https://img.shields.io/github/languages/top/dileepadev/finedeliver)
+![GitHub](https://img.shields.io/github/license/dileepadev/finedeliver?color=yellow)
+![GitHub commit activity](https://img.shields.io/github/commit-activity/m/dileepadev/finedeliver?color=brightgreen&label=commits)
 
 ## ✨ About
 
@@ -31,6 +31,7 @@ Initial release date - March 4, 2021
 >
 > **Initial release date:** March 4, 2021  
 > **Migration date:** December 30, 2025  
+> **First tagged release (v1.0.0):** December 31, 2026  
 > **Last review date:** December 31, 2025
 
 ## 💡 Deployment

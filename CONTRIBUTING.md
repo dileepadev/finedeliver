@@ -1,23 +1,19 @@
-# Contributing to fine-deliver
+# Contributing to finedeliver
 
 
-Thank you for your interest in contributing to [fine-deliver
-](https://github.com/dileepadev/fine-deliver
-)! We welcome contributions, including bug fixes, feature enhancements, documentation improvements, and other general improvements.
+Thank you for your interest in contributing to [finedeliver](https://github.com/dileepadev/finedeliver)! We welcome contributions, including bug fixes, feature enhancements, documentation improvements, and other general improvements.
 
 ## Getting Started
 
 1. **Fork the repository**  
    Fork this repository to your GitHub account. This creates a copy of the repository in your account, allowing you to make changes without affecting the original repository.  
-   To fork the repository, click the **Fork** button in the top right corner of this page or click [here to fork the repository](https://github.com/dileepadev/fine-deliver
-/fork).
+   To fork the repository, click the **Fork** button in the top right corner of this page or click [here to fork the repository](https://github.com/dileepadev/finedeliver/fork).
 
 2. **Clone your fork**  
    Clone your forked repository to your local machine using the following command:
 
    ```bash
-   git clone https://github.com/dileepadev/fine-deliver
-.git
+   git clone https://github.com/dileepadev/finedeliver.git
    ```
 
 3. **Create a new branch**  
@@ -56,45 +52,25 @@ Thank you for your interest in contributing to [fine-deliver
 - Ensure all tests pass before submitting your changes.
 - Keep your pull request focused and avoid unrelated changes.
 - Refer to the following templates and guidelines before submitting your changes:
-  - [fine-deliver
-/](https://github.com/dileepadev/fine-deliver
-/) - Root directory of the repository.
-    - [.github/](https://github.com/dileepadev/fine-deliver
-/tree/main/.github) - GitHub-specific files (workflows, templates, etc.).
-      - [ISSUE_TEMPLATE/](https://github.com/dileepadev/fine-deliver
-/tree/main/.github/ISSUE_TEMPLATE) - Contains all issue templates.
-        - [bug_report.md](https://github.com/dileepadev/fine-deliver
-/blob/main/.github/ISSUE_TEMPLATE/bug_report.md) - Template for reporting bugs.
-        - [documentation_update.md](https://github.com/dileepadev/fine-deliver
-/blob/main/.github/ISSUE_TEMPLATE/documentation_update.md) - Template for documentation updates.
-        - [feature_request.md](https://github.com/dileepadev/fine-deliver
-/blob/main/.github/ISSUE_TEMPLATE/feature_request.md) - Template for suggesting new features.
-        - [feedback.md](https://github.com/dileepadev/fine-deliver
-/blob/main/.github/ISSUE_TEMPLATE/feedback.md) - Template for general feedback.
-        - [other.md](https://github.com/dileepadev/fine-deliver
-/blob/main/.github/ISSUE_TEMPLATE/other.md) - Template for other types of issues.
-      - [PULL_REQUEST_TEMPLATE.md](https://github.com/dileepadev/fine-deliver
-/blob/main/.github/PULL_REQUEST_TEMPLATE.md) - Template for pull request submissions.
-    - [BRANCH_NAMING_GUIDELINES.md](https://github.com/dileepadev/fine-deliver
-/blob/main/BRANCH_NAMING_GUIDELINES.md) - Branch naming rules.
-    - [CHANGELOG.md](https://github.com/dileepadev/fine-deliver
-/blob/main/CHANGELOG.md) - Record of project changes.
-    - [CODE_OF_CONDUCT.md](https://github.com/dileepadev/fine-deliver
-/blob/main/CODE_OF_CONDUCT.md) - Contributor behavior guidelines.
-    - [COMMIT_MESSAGE_GUIDELINES.md](https://github.com/dileepadev/fine-deliver
-/blob/main/COMMIT_MESSAGE_GUIDELINES.md) - Rules for writing commit messages.
-    - [CONTRIBUTING.md](https://github.com/dileepadev/fine-deliver
-/blob/main/CONTRIBUTING.md) - How to contribute to the project.
-    - [LICENSE](https://github.com/dileepadev/fine-deliver
-/blob/main/LICENSE) - Project license.
-    - [PULL_REQUEST_GUIDELINES.md](https://github.com/dileepadev/fine-deliver
-/blob/main/PULL_REQUEST_GUIDELINES.md) - Guidelines for pull request submissions.
-    - [README.md](https://github.com/dileepadev/fine-deliver
-/blob/main/README.md) - Project overview.
-    - [SECURITY.md](https://github.com/dileepadev/fine-deliver
-/blob/main/SECURITY.md) - Security policy and reporting.
-    - [VERSIONING.md](https://github.com/dileepadev/fine-deliver
-/blob/main/VERSIONING.md) - Versioning strategy for the project.
+  - [finedeliver/](https://github.com/dileepadev/finedeliver/) - Root directory of the repository.
+    - [.github/](https://github.com/dileepadev/finedeliver/tree/main/.github) - GitHub-specific files (workflows, templates, etc.).
+      - [ISSUE_TEMPLATE/](https://github.com/dileepadev/finedeliver/tree/main/.github/ISSUE_TEMPLATE) - Contains all issue templates.
+        - [bug_report.md](https://github.com/dileepadev/finedeliver/blob/main/.github/ISSUE_TEMPLATE/bug_report.md) - Template for reporting bugs.
+        - [documentation_update.md](https://github.com/dileepadev/finedeliver/blob/main/.github/ISSUE_TEMPLATE/documentation_update.md) - Template for documentation updates.
+        - [feature_request.md](https://github.com/dileepadev/finedeliver/blob/main/.github/ISSUE_TEMPLATE/feature_request.md) - Template for suggesting new features.
+        - [feedback.md](https://github.com/dileepadev/finedeliver/blob/main/.github/ISSUE_TEMPLATE/feedback.md) - Template for general feedback.
+        - [other.md](https://github.com/dileepadev/finedeliver/blob/main/.github/ISSUE_TEMPLATE/other.md) - Template for other types of issues.
+      - [PULL_REQUEST_TEMPLATE.md](https://github.com/dileepadev/finedeliver/blob/main/.github/PULL_REQUEST_TEMPLATE.md) - Template for pull request submissions.
+    - [BRANCH_NAMING_GUIDELINES.md](https://github.com/dileepadev/finedeliver/blob/main/BRANCH_NAMING_GUIDELINES.md) - Branch naming rules.
+    - [CHANGELOG.md](https://github.com/dileepadev/finedeliver/blob/main/CHANGELOG.md) - Record of project changes.
+    - [CODE_OF_CONDUCT.md](https://github.com/dileepadev/finedeliver/blob/main/CODE_OF_CONDUCT.md) - Contributor behavior guidelines.
+    - [COMMIT_MESSAGE_GUIDELINES.md](https://github.com/dileepadev/finedeliver/blob/main/COMMIT_MESSAGE_GUIDELINES.md) - Rules for writing commit messages.
+    - [CONTRIBUTING.md](https://github.com/dileepadev/finedeliver/blob/main/CONTRIBUTING.md) - How to contribute to the project.
+    - [LICENSE](https://github.com/dileepadev/finedeliver/blob/main/LICENSE) - Project license.
+    - [PULL_REQUEST_GUIDELINES.md](https://github.com/dileepadev/finedeliver/blob/main/PULL_REQUEST_GUIDELINES.md) - Guidelines for pull request submissions.
+    - [README.md](https://github.com/dileepadev/finedeliver/blob/main/README.md) - Project overview.
+    - [SECURITY.md](https://github.com/dileepadev/finedeliver/blob/main/SECURITY.md) - Security policy and reporting.
+    - [VERSIONING.md](https://github.com/dileepadev/finedeliver/blob/main/VERSIONING.md) - Versioning strategy for the project.
 
 ## Code of Conduct
 
